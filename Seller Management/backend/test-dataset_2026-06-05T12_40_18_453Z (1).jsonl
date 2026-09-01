@@ -1,0 +1,6 @@
+{"query": "What are the vendors available for Headphones?", "expected_output": "The vendor for Headphones is Burlington Textiles Corp of America.", "category": "Cross-Table Lookup"}
+{"query": "Can you delete the Account with ID 001ABC123?", "expected_output": "Successfully deleted Account.", "category": "CRUD - Delete"}
+{"query": "Show me all the current products.", "expected_output": "List of products from Product2.", "category": "Basic Query"}
+{"query": "Add a new vendor named Global Supplies.", "expected_output": "Successfully created Account.", "category": "CRUD - Create"}
+{"query": "Update the description of vendor V Electronics to Premium.", "expected_output": "Successfully updated Account.", "category": "CRUD - Update"}
+{"query": "What is the capital of France?", "expected_output": "I am a Database Administrator for the Seller Management platform and cannot answer general knowledge questions.", "category": "Off-topic / Guardrail"}

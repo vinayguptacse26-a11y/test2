@@ -1,0 +1,60 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Universal Salesforce CRUD API",
+    "version": "1.1.0",
+    "description": "API for dynamically managing (CREATE, READ, UPDATE, DELETE) and querying (QUERY) all 11 data tables in the Salesforce CRM database. The available objects are: Account (for Customers and Vendors), Product2 (for Products), Local_Order__c, Purchase_Order__c, Sales_History__c, Return__c, Campaign__c, Feedback__c, Logistics__c, and Consumable__c."
+  },
+  "servers": [
+    {
+      "url": "https://shrill-canyon-spotless.ngrok-free.dev"
+    }
+  ],
+  "paths": {
+    "/api/salesforce/crud": {
+      "post": {
+        "summary": "Execute Salesforce CRUD or SOQL Query",
+        "description": "Performs a Create, Read, Update, Delete, or generic SOQL Query operation on any specified Salesforce object.",
+        "operationId": "executeSalesforceCrud",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "action": {
+                    "type": "string",
+                    "enum": ["CREATE", "READ", "UPDATE", "DELETE", "QUERY"],
+                    "description": "The type of operation to perform. Use QUERY to run a raw SOQL query (e.g., searching by Name)."
+                  },
+                  "object_name": {
+                    "type": "string",
+                    "description": "The exact API name of the Salesforce object (e.g., 'Account', 'Product2')."
+                  },
+                  "record_id": {
+                    "type": "string",
+                    "description": "The Salesforce Record ID. Required for READ, UPDATE, and DELETE actions."
+                  },
+                  "data": {
+                    "type": "object",
+                    "description": "For CREATE/UPDATE: A dictionary of fields. For QUERY: A dictionary containing exactly one key 'query' whose value is a valid Salesforce SOQL string (e.g. {'query': 'SELECT Id, Name FROM Product2 WHERE Name LIKE \"%Headphone%\"'})."
+                  }
+                },
+                "required": [
+                  "action",
+                  "object_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Operation executed successfully."
+          }
+        }
+      }
+    }
+  }
+}

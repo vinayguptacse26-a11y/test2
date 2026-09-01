@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+requests
+python-dotenv
+simple-salesforce
+azure-monitor-opentelemetry

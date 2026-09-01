@@ -1,0 +1,41 @@
+{
+    "inventory_urgency_8": {
+        "timestamp": 1780989156.994144,
+        "data": {
+            "decision": "Wait",
+            "urgency_analysis": "- Current stock level is 20 units, which is significantly higher than the total sales of 5 units over the last 30 days, indicating a low sales velocity.\n- There are no pending future orders, suggesting no immediate demand increase.\n- There are no pending inbound purchases, which means no additional stock is expected soon.\n- The total returns in the last 30 days are 0, indicating no quality issues reported by customers.\n- The average review rating is 4.2, which is above the threshold of 3.5, suggesting customer satisfaction with the product.\n- Given the current stock and sales velocity, there is no urgent need to reorder at this time."
+        }
+    },
+    "market_research_8": {
+        "timestamp": 1780645851.5516675,
+        "data": {
+            "research": "The Garmin Forerunner 965 features an AMOLED display, advanced sleep and recovery metrics, and is lighter and thinner than previous models. Supply chain remains stable, but pricing has increased. Expected future updates include ECG functionality."
+        }
+    },
+    "inventory_urgency_6": {
+        "timestamp": 1780645853.4340127,
+        "data": {
+            "decision": "Wait",
+            "urgency_analysis": "- Current stock of 45 units is sufficient compared to the total sales of 12 units in the last 30 days, indicating a healthy stock level.\n- The average sales velocity is approximately 0.4 units per day, suggesting that the current stock will last for about 112 days without additional orders.\n- There are no pending future orders or inbound purchases, which means there is no immediate demand pressure to reorder.\n- The total returns in the last 30 days are low (1 return), but the average review rating of 3.6 is below the threshold of concern (3.5), indicating potential quality issues that should be investigated before reordering.\n- It is advisable to monitor sales trends and customer feedback closely before making any reorders."
+        }
+    },
+    "market_research_6": {
+        "timestamp": 1780645856.0239582,
+        "data": {
+            "research": "Nike Air Max 270 remains a top seller, with updated versions featuring new materials. Supply chain trends for 2026 emphasize sustainability and efficiency. The latest reviews highlight its popularity and design improvements."
+        }
+    },
+    "inventory_urgency_5": {
+        "timestamp": 1780989166.473646,
+        "data": {
+            "decision": "Wait",
+            "urgency_analysis": "- Current stock of 105 units is sufficient to meet the total sales of 50 units over the past 30 days, indicating a healthy stock level.\n- With no pending future orders and no pending inbound purchases, there is no immediate need to reorder.\n- The total returns in the last 30 days are low (1 return), suggesting that product quality is generally acceptable.\n- The average review rating of 4.3 indicates customer satisfaction is relatively high, which does not warrant a pause in reorders for quality issues.\n- Monitor sales trends closely; if demand increases significantly, reassess the need for reordering."
+        }
+    },
+    "market_research_5": {
+        "timestamp": 1780989168.8742504,
+        "data": {
+            "research": "AirPods Pro 2 are highly regarded for sound quality and noise cancellation. Market trends show strong demand and positive reviews. Apple's supply chain focuses on sustainability and recycled materials."
+        }
+    }
+}
