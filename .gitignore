@@ -1,7 +1,9 @@
-# Ignore the sensitive documents folder
+# Repository-specific ignore rules for Seller Management project
+
+# Underwriting documents (sensitive PII)
 Underwriting_Document/
 
-# OS files
+# OS
 .DS_Store
 Thumbs.db
 
@@ -12,12 +14,35 @@ Thumbs.db
 # Python
 __pycache__/
 *.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+*.db
+.cache/
 
 # Node
 node_modules/
+dist/
 
-# Environment
-.env
-
-# Logs
+# Build artifacts
 *.log
+*.sqlite
+
+# Seller Management specific
+Seller Management/backend/.env
+Seller Management/backend/inventory.db
+Seller Management/backend/.cache/
+Seller Management/inventory-ai-hub/dist/
+Seller Management/**/__pycache__/
+Seller Management/**/*.pyc
+
+# Temp and editor files
+*.swp
+*~
+
+# Large data files (if any)
+*.csv
+*.xlsx
+
+# End of file
